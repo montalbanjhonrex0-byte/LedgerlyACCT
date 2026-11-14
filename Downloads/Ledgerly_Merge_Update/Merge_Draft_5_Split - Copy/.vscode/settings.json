@@ -1,0 +1,8 @@
+{
+    "java.project.sourcePaths": [
+        "Front-end",
+        "Back-end For Journal",
+        "Back-end For Columnar"
+    ],
+    "java.project.outputPath": "out"
+}
