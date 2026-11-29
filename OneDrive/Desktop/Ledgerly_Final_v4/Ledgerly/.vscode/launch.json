@@ -1,0 +1,12 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Ledgerly",
+            "request": "launch",
+            "mainClass": "LedgerlyAccounting",
+            "projectName": "ledgerly-frontend"
+        }
+    ]
+}
